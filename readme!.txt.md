@@ -1,5 +1,5 @@
 These scripts have been written by Timo Riikonen.
-If you enhance these, I would appreciate if you would send you improvements to me: timo.riikonen@tieto.com
+If you enhance these, I would appreciate if you would send you improvements to me with email or by using Github features.
 Copyright: GNU Lesser General Public License, https://www.gnu.org/licenses/lgpl-3.0.en.html
 
 What this does:
@@ -44,9 +44,9 @@ Time was same whether the script did nothing or had data to copy.
 # BUGS AND DEVELOPMENT NEEDS
 1. These scripts are complex to alter and thus it is error prone to use these.
 2. When you get new columns, this script will still work except values for these new columns are not copied to LongTermDatabaseName.
-2. Script to make an error if number of columns is higher than before. Add this script either to the  beginning of script 04 or as a separate step in the 
+* Script to make an error if number of columns is higher than before. Add this script either to the  beginning of script 04 or as a separate step in the 
 job.
-2B. Script to copy these values in retrospect. Note: this works perfectly only for the time duration of the ShortTermDatabaseName.
-2C. Alter the script so that column names are read automatically and thus fix issues 1 & 2.
+* Script to copy these values in retrospect. Note: this works perfectly only for the time duration of the ShortTermDatabaseName.
+* Alter the script so that column names are read automatically and thus fix issues 1 & 2.
 3. There is no error handling in script 04. 
 AFAIK this script doesn't need it, but perhaps there is a situation where it would be useful.
